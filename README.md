@@ -1,14 +1,8 @@
 # YouTube Lite
 
 A lightweight Flutter application that wraps the YouTube mobile web experience in a clean, dark-themed native shell. Built as a learning project to demonstrate WebView integration, feature-based architecture, and Material 3 theming in Flutter.
+<img width="400" height="466" alt="Screenshot 2026-03-07 at 12 41 29 AM" src="https://github.com/user-attachments/assets/db3b1569-0127-4524-bb3f-ad9f50a7b388" />
 
----
-
-## Preview
-
-> _Screenshot placeholder — run the app locally to see the UI._
-
----
 
 ## Features
 
